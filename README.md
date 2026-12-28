@@ -14,7 +14,3 @@ Tải APK ở mục [Releases](https://github.com/congluuit/PokemonOffline-APK/r
 ## Tool GM
 
 Chạm vào icon GM tròn ở mép màn hình để mở. Giữ và kéo để đặt icon ở chỗ khác. Bấm vào một món để xem hình và tác dụng trước khi gửi cho nhân vật.
-
-## Danh sách lỗi
-
-Các lỗi đã sửa, phần còn thiếu và phần chưa thử trên máy thật nằm trong [DANH_SACH_LOI.md](DANH_SACH_LOI.md).
