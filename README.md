@@ -11,6 +11,10 @@ Tải APK ở mục [Releases](https://github.com/congluuit/PokemonOffline-APK/r
 3. Nếu máy đang có bản gốc tiếng Trung, phải gỡ bản đó trước vì khóa ký khác nhau. Tiến độ của bản gốc sẽ mất.
 4. Các bản Việt hóa sau này cài đè được, tiến độ vẫn còn.
 
+## Cập nhật
+
+Từ bản 1.1.0, mỗi lần mở game có mạng, game tự kiểm tra bản mới ở đây. Bấm Cập nhật để tải và cài đè, tiến độ vẫn còn. Trong lúc cập nhật máy cần trống khoảng 2,3 GB. Lần đầu, Android sẽ hỏi quyền cho game cài ứng dụng.
+
 ## Tool GM
 
 Chạm vào icon GM tròn ở mép màn hình để mở. Giữ và kéo để đặt icon ở chỗ khác. Bấm vào một món để xem hình và tác dụng trước khi gửi cho nhân vật.
